@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+:root{--blue:#3454df;--ink:#132247;--muted:#485875;--line:#dbe3f1;font:16px/1.8 "Yu Gothic UI","Meiryo",sans-serif;color:var(--ink);scroll-behavior:smooth;scroll-padding:30px}
+body,h1,h2,h3,p,ol{margin:0}
+a{color:var(--blue);text-underline-offset:4px}button{font:inherit;cursor:pointer;color:inherit}
+.wrap{width:min(1160px,90%);margin:auto}
+.nav,nav,.logo,.small,.download,.eyebrow{display:flex;align-items:center}
+.nav{justify-content:space-between}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.nav{height:78px}.nav a,.download,footer a{text-decoration:none}.nav a{color:inherit}
+.logo{font:bold 20px Arial;letter-spacing:-.8px;gap:6px}.logo img{margin-right:5px}em{font-style:normal;color:var(--blue)}
+nav{gap:34px;font-size:15px;font-weight:600}nav a:hover{color:var(--blue)}
+.nav .small{background:#edf1ff;color:#284ac9;padding:8px 20px;border-radius:8px}
+.hero{background:radial-gradient(ellipse at 80% 44%,#d7e7ff 0,transparent 54%),linear-gradient(155deg,#f9fbff,#eef5ff);border-bottom:1px solid var(--line);overflow:hidden}
+.split{display:grid;grid-template-columns:44% 56%;align-items:center;padding:78px 0 70px}
+.eyebrow{font:700 13px/1.4 Consolas,monospace;letter-spacing:1.5px;color:var(--blue);gap:10px}
+.eyebrow i{width:9px;height:9px;background:currentColor;box-shadow:4px -4px #8cafff}
+.eyebrow span{opacity:.5}
+h1{font:800 clamp(72px,7.3vw,102px)/.96 Arial,sans-serif;letter-spacing:-.068em;margin:22px 0 27px}
+h2{font-size:clamp(26px,3.1vw,40px);line-height:1.45;letter-spacing:-.04em}
+.intro h2{font-size:clamp(21px,2vw,29px)}
+p{color:var(--muted)}.intro p{margin:14px 0 26px;line-height:1.9}
+.download{width:max-content;max-width:100%;justify-content:center;gap:13px;padding:15px 26px;background:var(--blue);border-radius:10px;box-shadow:0 5px 0 #203bac,0 12px 24px #3454df25;color:white;font-weight:700;font-size:17px}
+.download:hover{background:#2344d0;transform:translateY(-2px)}
+.meta{font-size:14px;line-height:1.9;margin-top:20px;color:var(--muted)}
+.visual,article{min-width:0}
+.shot{display:block;text-align:right;font-size:14px;font-weight:600;text-decoration:none}
+.shot img{display:block;width:100%;height:auto;border:1px solid #b7c8de;border-radius:8px;box-shadow:0 10px 28px #16366b1c;cursor:zoom-in}
+.shot span{display:inline-block;margin-top:10px}
+.shot:hover span,.shot:focus-visible span{text-decoration:underline}
+.shot:hover img{border-color:var(--blue)}
+.section{padding:84px 0}.section h2{margin:12px 0 40px}
+.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.showcase img{aspect-ratio:16/9;object-fit:contain;background:#192638}
+article h3{margin-top:12px}
+h3{font-size:21px;margin-bottom:7px}
+#guide{background:#eef4ff}
+ol{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:0;list-style:none;counter-reset:steps}
+li{counter-increment:steps;border-top:2px solid #adbfec;padding-top:20px}
+li:before{content:"STEP 0" counter(steps);font:bold 14px monospace;color:var(--blue)}
+code{overflow-wrap:anywhere;font-size:15px}
+details{border-top:1px solid #cfd9ea}details:last-child{border-bottom:1px solid #cfd9ea}
+summary{cursor:pointer;list-style:none;padding:22px 30px 22px 0;font-weight:700;font-size:18px;position:relative}
+summary:after{content:"＋";position:absolute;right:3px;color:var(--blue)}
+details[open] summary:after{content:"−"}details p{max-width:800px;padding-bottom:22px}
+footer{background:var(--ink);color:white;padding:36px 0}
+footer .wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}footer p{font-size:14px;color:#d1ddf4;flex:1}footer a{color:white;font-size:14px}
+@media(max-width:980px){nav{gap:15px}.split{grid-template-columns:46% 54%;padding:54px 0}h1{font-size:7.7vw}.wide{display:none}.intro{padding-right:15px}.download{font-size:15px;padding:13px 18px}.intro p br{display:none}.meta{font-size:13px}}
+@media(max-width:780px){nav a:not(.small){display:none}.nav{height:64px}.logo{font-size:17px}.logo img{width:30px;height:30px}.nav .small{font-size:13px;padding:6px 10px}.split,.showcase,ol{grid-template-columns:1fr;gap:32px}.split{padding:46px 0 32px}.intro{padding:0}.intro p{max-width:450px}h1{font-size:clamp(62px,15vw,86px);margin:16px 0 22px}.section{padding:54px 0}.section h2{margin-bottom:26px}footer p{flex-basis:100%}summary{font-size:16px}}
+@media(max-width:380px){.logo{font-size:15px}.nav .small{font-size:12px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}

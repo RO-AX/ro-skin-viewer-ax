@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RO Skin Viewer AX ｜ ラグナロクオンラインのスキン制作支援ツール</title>
+<meta name="description" content="ROのスキンを並べて比較し、気になる部品をクリックしてファイル名や寸法を確認。Windows用のスキン制作支援ツールです。">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#home"><img src="mark.svg" alt="" width="36" height="36">RO Skin Viewer <em>AX</em></a>
+<nav><a href="#features">機能</a><a href="#guide">使い方</a><a href="#faq">よくある質問</a><a class="small" href="#download">ダウンロード</a></nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap split">
+<div class="intro"><div class="eyebrow"><i></i> RAGNAROK ONLINE <span>/</span> SKIN TOOL</div>
+<h1>RO Skin<br>Viewer <em>AX</em></h1>
+<h2>スキンの違いを、ひと目で。</h2>
+<p>ゲームを起動せずに、2つのスキンを並べて比較。<br>気になる部品をクリックすれば、画像ファイルと<br class="wide">サイズがすぐにわかります。</p>
+<a id="download" class="download" href="https://raw.githubusercontent.com/RO-AX/ro-skin-viewer-ax/refs/heads/main/SkinViewerAX.exe"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 3L9 2v7H1zm10-1 8-1v8h-8zM1 11h8v7l-8-1zm10 0h8v8l-8-1z"/></svg>Windows 版をダウンロード</a>
+<div class="meta">無料・非営利利用　/　Windows x64　/　EXE 約450 KB<br><a href="https://dotnet.microsoft.com/ja-jp/download/dotnet/10.0">.NET 10 Desktop Runtime（x64）</a> が必要です。</div>
+<div role="status" id="notice"></div></div>
+<div class="visual">
+<a class="shot" href="images/compare.png" target="_blank" rel="noopener"><img src="images/compare.png" width="1920" height="1080" fetchpriority="high" alt="基本情報をAX OrbitとBasic Skinで左右に並べた比較画面"><span>別タブで拡大 ↗</span></a>
+</div></div></section>
+<section class="wrap section" id="features">
+<div class="eyebrow"><i></i> FEATURES</div><h2>気になるところから、部品を探す。</h2>
+<div class="showcase">
+<article><a class="shot" href="images/zoom.png" target="_blank" rel="noopener"><img src="images/zoom.png" width="1920" height="1080" loading="lazy" alt="基本情報を拡大し、選択した部品を右側に表示した画面"><span>別タブで拡大 ↗</span></a><h3>画面とファイルを行き来</h3><p>部品を選ぶと、使われている画面を表示します。複数の画面で共用する部品も、一覧から切り替えられます。</p></article>
+<article><a class="shot" href="images/main.png" target="_blank" rel="noopener"><img src="images/main.png" width="1920" height="1080" loading="lazy" alt="背景画像の下に部品検査の一覧を表示した作業画面"><span>別タブで拡大 ↗</span></a><h3>2,317点の参照表と照合</h3><p>ファイルの不足や寸法違いを絞り込み、CSVで保存できます。参照表は2種類のスキンを基にしているため、不足のすべてが不具合とは限りません。</p></article>
+<article><a class="shot" href="images/preview.png" target="_blank" rel="noopener"><img src="images/preview.png" width="1882" height="943" loading="lazy" alt="ゲームの背景に複数のウィンドウを配置したプレビュー画面"><span>別タブで拡大 ↗</span></a><h3>背景に重ねて確認</h3><p>お気に入りのスクリーンショットに複数のウィンドウを並べ、文字の読みやすさを確認。配置した状態をPNGで保存できます。</p></article>
+</div></section>
+<section id="guide"><div class="wrap section"><div class="eyebrow"><i></i> GET STARTED</div><h2>最初のスキンを表示するまで</h2>
+<ol><li><h3>アプリを起動</h3><p>書き込み可能なフォルダにアプリを起動し、<code>SkinViewerAX.exe</code> を起動します。</p></li>
+<li><h3>作業フォルダを選択</h3><p>制作中のスキン、または複数のスキンをまとめた親フォルダを選びます。</p></li>
+<li><h3>比べたい画面を選択</h3><p>左の画面一覧から基本情報などを選び、上部の比較欄で別のスキンを指定します。</p></li></ol>
+</div></section>
+<section class="wrap section" id="faq"><div class="eyebrow"><i></i> FAQ</div><h2>よくある質問</h2>
+<details><summary>ゲームを起動する必要はありますか？</summary><p>いいえ。Windows x64向けの単体アプリです。ゲームの起動やインストールは不要です。表示したいスキンの画像は別途ご用意ください。</p></details>
+<details><summary>Basic Skinは付属していますか？</summary><p>スキン画像は付属しません。お手元に展開済みの画像があれば、EXEと同じ場所の <code>skins/Basic Skin</code> に配置すると比較先に選べます。GRFの直接読み込みには対応していません。</p></details>
+<details><summary>比較先の部品を適用すると、すぐに上書きされますか？</summary><p>右クリックで適用した部品は、保存するまで緑枠の「適用待ち」になります。保存時に元の画像は <code>history</code> に退避されます。「直前の保存を元に戻す」で取り消せます。</p></details>
+<details><summary>ゲーム内と同じ表示になりますか？</summary><p>画面定義を基にしたプレビューです。文字や透過、特殊な合成などに差が出ることがあります。仕上げはゲーム内でもご確認ください。</p></details>
+<details><summary>無料で使えますか？</summary><p>非営利目的で無料で使えます。有償配布はできません。<a href="https://github.com/RO-AX/ro-skin-viewer-ax#readme">利用条件・再配布について</a>もご確認ください。</p></details>
+<details><summary>実際の画面や設定方法をもっと見たいときは？</summary><p><a href="https://github.com/RO-AX/ro-skin-viewer-ax#readme">GitHubの説明書</a>に、比較画面やプレビューのスクリーンショット、画面定義ファイルの書き方を掲載しています。</p></details>
+</section></main>
+<footer><div class="wrap"><strong>RO Skin Viewer AX</strong><p>本ツールは個人制作の非公式ツールです。ガンホー・オンライン・エンターテイメント株式会社、株式会社Gravityとは関係ありません。各社へのお問い合わせはお控えください。</p><a href="https://github.com/RO-AX/ro-skin-viewer-ax">GitHub</a><a href="#home">ページ上部へ</a></div></footer>
+</body></html>
