@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RO Skin Viewer AX | Skin making tool for Ragnarok Online</title>
+<meta name="description" content="Compare two RO skins side by side and click any part to see its file name and size. A skin making tool for Windows.">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><div class="langs"><div class="wrap"><a href="../index.html" lang="ja" hreflang="ja">日本語</a><a href="./index.html" lang="en" hreflang="en" aria-current="page">English</a><a href="../th/index.html" lang="th" hreflang="th">ไทย</a></div></div>
+<div class="wrap nav"><a class="logo" href="#home"><img src="../mark.svg" alt="" width="36" height="36">RO Skin Viewer <em>AX</em></a>
+<nav><a href="#features">Features</a><a href="#guide">How to use</a><a href="#faq">FAQ</a><a class="small" href="#download">Download</a></nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap split">
+<div class="intro"><div class="eyebrow"><i></i> RAGNAROK ONLINE <span>/</span> SKIN TOOL</div>
+<h1>RO Skin<br>Viewer <em>AX</em></h1>
+<h2>See how skins differ at a glance.</h2>
+<p>Compare two skins side by side without starting the game. Click a part to see its image file and size right away.</p>
+<a id="download" class="download" href="https://raw.githubusercontent.com/RO-AX/ro-skin-viewer-ax/refs/heads/main/SkinViewerAX.exe"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 3L9 2v7H1zm10-1 8-1v8h-8zM1 11h8v7l-8-1zm10 0h8v8l-8-1z"/></svg>Download for Windows</a>
+<div class="meta">Free for non-commercial use / Windows x64 / EXE about 525 KB<br>Requires <a href="https://dotnet.microsoft.com/en-us/download/dotnet/10.0">.NET 10 Desktop Runtime (x64)</a>.</div>
+<div role="status" id="notice"></div></div>
+<div class="visual">
+<a class="shot" href="../images/compare.png" target="_blank" rel="noopener"><img src="../images/compare.png" width="1920" height="1080" fetchpriority="high" alt="Basic Information window compared between AX Orbit and Basic Skin (Japanese UI)"><span>Open full size in a new tab ↗</span></a>
+</div></div></section>
+<section class="wrap section" id="features">
+<div class="eyebrow"><i></i> FEATURES</div><h2>Find parts starting from what caught your eye.</h2>
+<div class="showcase">
+<article><a class="shot" href="../images/zoom.png" target="_blank" rel="noopener"><img src="../images/zoom.png" width="1920" height="1080" loading="lazy" alt="Zoomed Basic Information window with the selected part shown on the right (Japanese UI)"><span>Open full size in a new tab ↗</span></a><h3>Jump between screens and files</h3><p>Select a part to show the screen that uses it. Parts shared by several screens can be switched from a list.</p></article>
+<article><a class="shot" href="../images/main.png" target="_blank" rel="noopener"><img src="../images/main.png" width="1920" height="1080" loading="lazy" alt="Work view with the part check list under a background image (Japanese UI)"><span>Open full size in a new tab ↗</span></a><h3>Check against a 2,317-entry reference</h3><p>Filter missing files and size differences and save them as CSV. The reference list is based on two skins, so not every missing file is a defect.</p></article>
+<article><a class="shot" href="../images/preview.png" target="_blank" rel="noopener"><img src="../images/preview.png" width="1882" height="943" loading="lazy" alt="Preview with several windows placed on a game background (Japanese UI)"><span>Open full size in a new tab ↗</span></a><h3>Check on top of a background</h3><p>Place several windows on your favorite screenshot to check readability. Save the layout as a PNG.</p></article>
+</div></section>
+<section id="guide"><div class="wrap section"><div class="eyebrow"><i></i> GET STARTED</div><h2>Showing your first skin</h2>
+<ol><li><h3>Start the app</h3><p>Put it in a folder you can write to and run <code>SkinViewerAX.exe</code>.</p></li>
+<li><h3>Choose a work folder</h3><p>Press “Work folder...” and pick the skin you are making, or a parent folder that holds several skins.</p></li>
+<li><h3>Pick a screen to compare</h3><p>Choose a screen such as Basic Info from the list on the left, then pick another skin in the Compare box at the top.</p></li></ol>
+</div></section>
+<section class="wrap section" id="faq"><div class="eyebrow"><i></i> FAQ</div><h2>Frequently asked questions</h2>
+<details><summary>Do I need to start the game?</summary><p>No. It is a standalone app for Windows x64. You do not need to start or install the game. Prepare the skin images you want to view yourself.</p></details>
+<details><summary>Is Basic Skin included?</summary><p>No skin images are included. If you have the extracted images, put them in <code>skins/Basic Skin</code> next to the EXE to use them for comparison. Reading GRF files directly is not supported.</p></details>
+<details><summary>Are files overwritten as soon as I apply a part?</summary><p>Parts applied by right-clicking stay “pending” with a green frame until you save. On saving, the original images are backed up to <code>history</code>. “Undo last save” reverts them.</p></details>
+<details><summary>Does it look exactly like in the game?</summary><p>It is a preview based on screen definitions. Text, transparency and special compositing may differ. Please check the final result in the game.</p></details>
+<details><summary>Which languages does the app support?</summary><p>Japanese, English and Thai, switched at the top of the window. The order and names of the screen list can be changed with “Edit menu”. The screenshots on this page show the Japanese UI.</p></details>
+<details><summary>Is it free?</summary><p>It is free for non-commercial use. Paid distribution is not allowed. See also the <a href="https://github.com/RO-AX/ro-skin-viewer-ax#readme">terms of use and redistribution (Japanese)</a>.</p></details>
+<details><summary>Where can I learn more?</summary><p>The <a href="https://github.com/RO-AX/ro-skin-viewer-ax#readme">README on GitHub (Japanese)</a> has screenshots and explains how to write the screen definition files.</p></details>
+</section></main>
+<footer><div class="wrap"><strong>RO Skin Viewer AX</strong><p>This is an unofficial tool made by an individual. It is not affiliated with GungHo Online Entertainment, Inc. or Gravity Co., Ltd. Please do not contact those companies about it.</p><a href="https://github.com/RO-AX/ro-skin-viewer-ax">GitHub</a><a href="#home">Back to top</a></div></footer>
+</body></html>

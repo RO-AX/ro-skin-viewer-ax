@@ -48,3 +48,12 @@ footer .wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}footer p{fo
 @media(max-width:780px){nav a:not(.small){display:none}.nav{height:64px}.logo{font-size:17px}.logo img{width:30px;height:30px}.nav .small{font-size:13px;padding:6px 10px}.split,.showcase,ol{grid-template-columns:1fr;gap:32px}.split{padding:46px 0 32px}.intro{padding:0}.intro p{max-width:450px}h1{font-size:clamp(62px,15vw,86px);margin:16px 0 22px}.section{padding:54px 0}.section h2{margin-bottom:26px}footer p{flex-basis:100%}summary{font-size:16px}}
 @media(max-width:380px){.logo{font-size:15px}.nav .small{font-size:12px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+.langs{border-bottom:1px solid var(--line);background:#f7f9ff;font-size:13px}
+.langs .wrap{display:flex;justify-content:flex-end;gap:6px;padding:4px 0}
+.langs a{padding:1px 10px;border-radius:6px;text-decoration:none}
+.langs a[aria-current]{background:#e3e9ff;color:var(--ink);font-weight:700}
+:lang(en){font-family:"Segoe UI",Arial,sans-serif}
+:lang(th){font-family:"Leelawadee UI","Leelawadee","Noto Sans Thai",Tahoma,sans-serif}
+html:lang(th) h2,html:lang(th) .intro h2{letter-spacing:0;line-height:1.6}
+.logo:lang(th),h1:lang(th),.eyebrow:lang(th){font-family:Arial,sans-serif}
+code{font-family:Consolas,monospace}
