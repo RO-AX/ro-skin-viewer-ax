@@ -57,3 +57,9 @@ footer .wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}footer p{fo
 html:lang(th) h2,html:lang(th) .intro h2{letter-spacing:0;line-height:1.6}
 .logo:lang(th),h1:lang(th),.eyebrow:lang(th){font-family:Arial,sans-serif}
 code{font-family:Consolas,monospace}
+.history{padding-top:0}.history h3{margin-top:26px}.history time{font-size:14px;font-weight:400;color:var(--muted);margin-left:10px}
+.history ul{margin:6px 0 0;padding-left:1.3em;color:var(--muted)}
+.history li{counter-increment:none;border:0;padding:0}.history li:before{content:none}
+nav a{white-space:nowrap}
+@media(max-width:980px){nav{gap:12px;font-size:14px}.nav .small{padding:8px 12px}}
+@media(max-width:780px){.nav .small{padding:6px 10px}}
